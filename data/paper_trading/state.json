@@ -1,6 +1,6 @@
 {
   "initial_equity": 70000,
-  "cash": 63212.599729537964,
+  "cash": 35011.19951057434,
   "open_positions": [
     {
       "symbol": "3218.TWO",
@@ -10,8 +10,52 @@
       "position_pct": 0.0986,
       "divergence_low": 111.0,
       "signal_score": 0.32428652768834665,
-      "peak_price": 125.0,
+      "peak_price": 129.5,
       "note": "自動掃描 score=0.32"
+    },
+    {
+      "symbol": "NFLX",
+      "entry_date": "2026-12-01",
+      "entry_price": 61.58000183105469,
+      "shares": 102,
+      "position_pct": 0.0899,
+      "divergence_low": 56.560001373291016,
+      "signal_score": 0.26605888547526024,
+      "peak_price": 61.58000183105469,
+      "note": "自動掃描 score=0.27"
+    },
+    {
+      "symbol": "RIVN",
+      "entry_date": "2026-12-01",
+      "entry_price": 12.239999771118164,
+      "shares": 496,
+      "position_pct": 0.0867,
+      "divergence_low": 10.284000396728516,
+      "signal_score": 0.2445562584236028,
+      "peak_price": 12.239999771118164,
+      "note": "自動掃描 score=0.24"
+    },
+    {
+      "symbol": "3306.TWO",
+      "entry_date": "2026-12-01",
+      "entry_price": 41.20000076293945,
+      "shares": 191,
+      "position_pct": 0.1128,
+      "divergence_low": 37.54999923706055,
+      "signal_score": 0.41835755367455413,
+      "peak_price": 41.20000076293945,
+      "note": "自動掃描 score=0.42"
+    },
+    {
+      "symbol": "1342.TW",
+      "entry_date": "2026-12-01",
+      "entry_price": 95.0,
+      "shares": 84,
+      "position_pct": 0.1152,
+      "divergence_low": 87.5,
+      "signal_score": 0.4348624842021618,
+      "peak_price": 95.0,
+      "note": "自動掃描 score=0.43"
     }
   ],
   "closed_trades": [
@@ -1736,18 +1780,59 @@
     {
       "date": "2026-11-28",
       "equity": 70032.59972953796
+    },
+    {
+      "date": "2026-12-01",
+      "equity": 70335.09972953796
     }
   ],
   "start_date": "2026-03-12",
-  "last_scan_date": "2026-11-28",
+  "last_scan_date": "2026-12-01",
   "last_scan_summary": {
     "scanned": 1713,
-    "new_entries": [],
+    "new_entries": [
+      {
+        "symbol": "NFLX",
+        "entry_price": 61.58000183105469,
+        "shares": 102,
+        "position_pct": 0.0899,
+        "signal_score": 0.26605888547526024,
+        "reason": "底背離+右側確認 (RSI=27.5, score=0.27, pos=9%)"
+      },
+      {
+        "symbol": "RIVN",
+        "entry_price": 12.239999771118164,
+        "shares": 496,
+        "position_pct": 0.0867,
+        "signal_score": 0.2445562584236028,
+        "reason": "底背離+右側確認 (RSI=27.9, score=0.24, pos=9%)"
+      },
+      {
+        "symbol": "3306.TWO",
+        "entry_price": 41.20000076293945,
+        "shares": 191,
+        "position_pct": 0.1128,
+        "signal_score": 0.41835755367455413,
+        "reason": "底背離+右側確認 (RSI=28.0, score=0.42, pos=11%)"
+      },
+      {
+        "symbol": "1342.TW",
+        "entry_price": 95.0,
+        "shares": 84,
+        "position_pct": 0.1152,
+        "signal_score": 0.4348624842021618,
+        "reason": "底背離+右側確認 (RSI=31.2, score=0.43, pos=12%)"
+      }
+    ],
     "auto_exits": [],
     "skipped": [
-      "3218.TWO"
+      "2101.TW",
+      "3218.TWO",
+      "6026.TWO",
+      "6589.TW",
+      "6605.TW"
     ],
     "errors": [],
-    "run_at": "2026-11-28 05:11"
+    "run_at": "2026-12-01 13:02"
   }
 }
