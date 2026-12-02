@@ -10,7 +10,7 @@
       "position_pct": 0.0986,
       "divergence_low": 111.0,
       "signal_score": 0.32428652768834665,
-      "peak_price": 129.5,
+      "peak_price": 130.0,
       "note": "自動掃描 score=0.32"
     },
     {
@@ -32,7 +32,7 @@
       "position_pct": 0.0867,
       "divergence_low": 10.284000396728516,
       "signal_score": 0.2445562584236028,
-      "peak_price": 12.239999771118164,
+      "peak_price": 12.402999877929688,
       "note": "自動掃描 score=0.24"
     },
     {
@@ -54,7 +54,7 @@
       "position_pct": 0.1152,
       "divergence_low": 87.5,
       "signal_score": 0.4348624842021618,
-      "peak_price": 95.0,
+      "peak_price": 96.0,
       "note": "自動掃描 score=0.43"
     }
   ],
@@ -1784,55 +1784,30 @@
     {
       "date": "2026-12-01",
       "equity": 70335.09972953796
+    },
+    {
+      "date": "2026-12-02",
+      "equity": 70353.07734107971
     }
   ],
   "start_date": "2026-03-12",
-  "last_scan_date": "2026-12-01",
+  "last_scan_date": "2026-12-02",
   "last_scan_summary": {
     "scanned": 1713,
-    "new_entries": [
-      {
-        "symbol": "NFLX",
-        "entry_price": 61.58000183105469,
-        "shares": 102,
-        "position_pct": 0.0899,
-        "signal_score": 0.26605888547526024,
-        "reason": "底背離+右側確認 (RSI=27.5, score=0.27, pos=9%)"
-      },
-      {
-        "symbol": "RIVN",
-        "entry_price": 12.239999771118164,
-        "shares": 496,
-        "position_pct": 0.0867,
-        "signal_score": 0.2445562584236028,
-        "reason": "底背離+右側確認 (RSI=27.9, score=0.24, pos=9%)"
-      },
-      {
-        "symbol": "3306.TWO",
-        "entry_price": 41.20000076293945,
-        "shares": 191,
-        "position_pct": 0.1128,
-        "signal_score": 0.41835755367455413,
-        "reason": "底背離+右側確認 (RSI=28.0, score=0.42, pos=11%)"
-      },
-      {
-        "symbol": "1342.TW",
-        "entry_price": 95.0,
-        "shares": 84,
-        "position_pct": 0.1152,
-        "signal_score": 0.4348624842021618,
-        "reason": "底背離+右側確認 (RSI=31.2, score=0.43, pos=12%)"
-      }
-    ],
+    "new_entries": [],
     "auto_exits": [],
     "skipped": [
-      "2101.TW",
-      "3218.TWO",
-      "6026.TWO",
-      "6589.TW",
-      "6605.TW"
+      "1342.TW",
+      "2530.TW",
+      "2539.TW",
+      "2547.TW",
+      "4147.TWO",
+      "5607.TW",
+      "6186.TWO",
+      "9911.TW",
+      "7855.TW"
     ],
     "errors": [],
-    "run_at": "2026-12-01 13:02"
+    "run_at": "2026-12-02 18:49"
   }
 }
