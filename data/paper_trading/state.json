@@ -10,7 +10,7 @@
       "position_pct": 0.0986,
       "divergence_low": 111.0,
       "signal_score": 0.32428652768834665,
-      "peak_price": 130.0,
+      "peak_price": 131.0,
       "note": "自動掃描 score=0.32"
     },
     {
@@ -1792,31 +1792,20 @@
     {
       "date": "2026-12-03",
       "equity": 70305.41940498352
+    },
+    {
+      "date": "2026-12-04",
+      "equity": 70237.06927680969
     }
   ],
   "start_date": "2026-03-12",
-  "last_scan_date": "2026-12-03",
+  "last_scan_date": "2026-12-04",
   "last_scan_summary": {
     "scanned": 1713,
     "new_entries": [],
     "auto_exits": [],
-    "skipped": [
-      "6803.TWO",
-      "1231.TW",
-      "1444.TW",
-      "1708.TW",
-      "2547.TW",
-      "2607.TW",
-      "2641.TWO",
-      "2707.TW",
-      "2838.TW",
-      "4137.TW",
-      "5534.TW",
-      "6177.TW",
-      "6186.TWO",
-      "7855.TW"
-    ],
+    "skipped": [],
     "errors": [],
-    "run_at": "2026-12-03 22:48"
+    "run_at": "2026-12-04 12:43"
   }
 }
