@@ -1796,16 +1796,20 @@
     {
       "date": "2026-12-04",
       "equity": 70237.06927680969
+    },
+    {
+      "date": "2026-12-05",
+      "equity": 70103.0695438385
     }
   ],
   "start_date": "2026-03-12",
-  "last_scan_date": "2026-12-04",
+  "last_scan_date": "2026-12-05",
   "last_scan_summary": {
     "scanned": 1713,
     "new_entries": [],
     "auto_exits": [],
     "skipped": [],
     "errors": [],
-    "run_at": "2026-12-04 12:43"
+    "run_at": "2026-12-05 04:51"
   }
 }
