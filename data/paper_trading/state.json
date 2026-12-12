@@ -1838,59 +1838,20 @@
     {
       "date": "2026-12-11",
       "equity": 68751.74005317688
+    },
+    {
+      "date": "2026-12-12",
+      "equity": 68751.74005317688
     }
   ],
   "start_date": "2026-03-12",
-  "last_scan_date": "2026-12-11",
+  "last_scan_date": "2026-12-12",
   "last_scan_summary": {
-    "scanned": 1714,
+    "scanned": 1716,
     "new_entries": [],
-    "auto_exits": [
-      {
-        "symbol": "NFLX",
-        "entry_date": "2026-12-01",
-        "exit_date": "2026-12-11",
-        "entry_price": 61.58000183105469,
-        "exit_price": 59.9900016784668,
-        "shares": 102,
-        "position_pct": 0.0899,
-        "signal_score": 0.26605888547526024,
-        "pnl_twd": -187.0,
-        "pnl_pct": -2.58,
-        "exit_reason": "time_stop_10d",
-        "exit_time": "2026-12-11 12:51"
-      },
-      {
-        "symbol": "3306.TWO",
-        "entry_date": "2026-12-01",
-        "exit_date": "2026-12-11",
-        "entry_price": 41.20000076293945,
-        "exit_price": 38.900001525878906,
-        "shares": 191,
-        "position_pct": 0.1128,
-        "signal_score": 0.41835755367455413,
-        "pnl_twd": -470.0,
-        "pnl_pct": -5.58,
-        "exit_reason": "time_stop_10d",
-        "exit_time": "2026-12-11 12:51"
-      },
-      {
-        "symbol": "1342.TW",
-        "entry_date": "2026-12-01",
-        "exit_date": "2026-12-11",
-        "entry_price": 95.0,
-        "exit_price": 91.0999984741211,
-        "shares": 84,
-        "position_pct": 0.1152,
-        "signal_score": 0.4348624842021618,
-        "pnl_twd": -359.0,
-        "pnl_pct": -4.11,
-        "exit_reason": "time_stop_10d",
-        "exit_time": "2026-12-11 12:51"
-      }
-    ],
+    "auto_exits": [],
     "skipped": [],
     "errors": [],
-    "run_at": "2026-12-11 12:51"
+    "run_at": "2026-12-12 12:49"
   }
 }
