@@ -1,7 +1,19 @@
 {
   "initial_equity": 70000,
-  "cash": 68751.74005317688,
-  "open_positions": [],
+  "cash": 64035.94016456604,
+  "open_positions": [
+    {
+      "symbol": "1102.TW",
+      "entry_date": "2026-12-19",
+      "entry_price": 32.29999923706055,
+      "shares": 146,
+      "position_pct": 0.0688,
+      "divergence_low": 31.649999618530273,
+      "signal_score": 0.12543147034934,
+      "peak_price": 32.29999923706055,
+      "note": "自動掃描 score=0.13"
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "4129.TWO",
@@ -1858,16 +1870,29 @@
     {
       "date": "2026-12-18",
       "equity": 68751.74005317688
+    },
+    {
+      "date": "2026-12-19",
+      "equity": 68751.74005317688
     }
   ],
   "start_date": "2026-03-12",
-  "last_scan_date": "2026-12-18",
+  "last_scan_date": "2026-12-19",
   "last_scan_summary": {
-    "scanned": 1718,
-    "new_entries": [],
+    "scanned": 1723,
+    "new_entries": [
+      {
+        "symbol": "1102.TW",
+        "entry_price": 32.29999923706055,
+        "shares": 146,
+        "position_pct": 0.0688,
+        "signal_score": 0.12543147034934,
+        "reason": "底背離+右側確認 (RSI=27.5, score=0.13, pos=7%)"
+      }
+    ],
     "auto_exits": [],
     "skipped": [],
     "errors": [],
-    "run_at": "2026-12-18 02:34"
+    "run_at": "2026-12-19 03:42"
   }
 }
