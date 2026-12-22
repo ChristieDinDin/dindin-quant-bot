@@ -1,7 +1,7 @@
 # Taiwan Stock Master List
 # This file contains stock codes and their Chinese/English names
 # Source: TWSE + TPEX OpenAPI
-# Last Updated: 2026-12-19 | 1635 stocks | ≥20.0M TWD/day
+# Last Updated: 2026-12-22 | 1636 stocks | ≥20.0M TWD/day
 # Policy: append-only (stocks removed only after ≥45 days with no data)
 
 blue_chips:
@@ -473,7 +473,7 @@ high_volume:
   3702.TW: 大聯大
   3704.TW: 合勤控
   3706.TW: 神達
-  3708.TW: 上緯投控
+  3708.TW: 上緯控股
   3711.TW: 日月光投控
   3712.TW: 永崴投控
   3714.TW: 富采
@@ -1798,3 +1798,4 @@ high_volume:
   3259.TWO: 鑫創
   4565.TWO: 宏偉
   7801.TWO: 華芸科技
+  6762.TWO: 達亞
