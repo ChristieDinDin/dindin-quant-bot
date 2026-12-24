@@ -1,6 +1,6 @@
 {
   "initial_equity": 70000,
-  "cash": 64035.94016456604,
+  "cash": 54188.41004371643,
   "open_positions": [
     {
       "symbol": "1102.TW",
@@ -12,6 +12,28 @@
       "signal_score": 0.12543147034934,
       "peak_price": 32.29999923706055,
       "note": "自動掃描 score=0.13"
+    },
+    {
+      "symbol": "DIA",
+      "entry_date": "2026-12-24",
+      "entry_price": 500.1700134277344,
+      "shares": 9,
+      "position_pct": 0.0696,
+      "divergence_low": 475.6099853515625,
+      "signal_score": 0.13083737405905885,
+      "peak_price": 500.1700134277344,
+      "note": "自動掃描 score=0.13"
+    },
+    {
+      "symbol": "7848.TWO",
+      "entry_date": "2026-12-24",
+      "entry_price": 243.0,
+      "shares": 22,
+      "position_pct": 0.0791,
+      "divergence_low": 180.0,
+      "signal_score": 0.19420768921980297,
+      "peak_price": 243.0,
+      "note": "自動掃描 score=0.19"
     }
   ],
   "closed_trades": [
@@ -1882,16 +1904,37 @@
     {
       "date": "2026-12-23",
       "equity": 68722.53994178772
+    },
+    {
+      "date": "2026-12-24",
+      "equity": 68700.6402759552
     }
   ],
   "start_date": "2026-03-12",
-  "last_scan_date": "2026-12-23",
+  "last_scan_date": "2026-12-24",
   "last_scan_summary": {
-    "scanned": 1725,
-    "new_entries": [],
+    "scanned": 1727,
+    "new_entries": [
+      {
+        "symbol": "DIA",
+        "entry_price": 500.1700134277344,
+        "shares": 9,
+        "position_pct": 0.0696,
+        "signal_score": 0.13083737405905885,
+        "reason": "底背離+右側確認 (RSI=32.0, score=0.13, pos=7%)"
+      },
+      {
+        "symbol": "7848.TWO",
+        "entry_price": 243.0,
+        "shares": 22,
+        "position_pct": 0.0791,
+        "signal_score": 0.19420768921980297,
+        "reason": "底背離+右側確認 (RSI=32.9, score=0.19, pos=8%)"
+      }
+    ],
     "auto_exits": [],
     "skipped": [],
     "errors": [],
-    "run_at": "2026-12-23 04:22"
+    "run_at": "2026-12-24 04:01"
   }
 }
