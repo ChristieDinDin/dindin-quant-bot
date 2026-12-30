@@ -1,6 +1,6 @@
 {
   "initial_equity": 70000,
-  "cash": 47971.02998542786,
+  "cash": 42732.89993476868,
   "open_positions": [
     {
       "symbol": "DIA",
@@ -45,6 +45,17 @@
       "signal_score": 0.19597235298936583,
       "peak_price": 13.359999656677246,
       "note": "自動掃描 score=0.20"
+    },
+    {
+      "symbol": "XLE",
+      "entry_date": "2026-12-30",
+      "entry_price": 63.11000061035156,
+      "shares": 83,
+      "position_pct": 0.0769,
+      "divergence_low": 56.709999084472656,
+      "signal_score": 0.17965341166675616,
+      "peak_price": 63.11000061035156,
+      "note": "自動掃描 score=0.18"
     }
   ],
   "closed_trades": [
@@ -1945,44 +1956,32 @@
     {
       "date": "2026-12-29",
       "equity": 68647.16965675354
+    },
+    {
+      "date": "2026-12-30",
+      "equity": 68555.12961006165
     }
   ],
   "start_date": "2026-03-12",
-  "last_scan_date": "2026-12-29",
+  "last_scan_date": "2026-12-30",
   "last_scan_summary": {
-    "scanned": 1729,
-    "new_entries": [],
-    "auto_exits": [
+    "scanned": 1732,
+    "new_entries": [
       {
-        "symbol": "1102.TW",
-        "entry_date": "2026-12-19",
-        "exit_date": "2026-12-29",
-        "entry_price": 32.29999923706055,
-        "exit_price": 31.799999237060547,
-        "shares": 146,
-        "position_pct": 0.0688,
-        "signal_score": 0.12543147034934,
-        "pnl_twd": -92.0,
-        "pnl_pct": -1.55,
-        "exit_reason": "time_stop_10d",
-        "exit_time": "2026-12-29 05:38"
+        "symbol": "XLE",
+        "entry_price": 63.11000061035156,
+        "shares": 83,
+        "position_pct": 0.0769,
+        "signal_score": 0.17965341166675616,
+        "reason": "底背離+右側確認 (RSI=29.3, score=0.18, pos=8%)"
       }
     ],
+    "auto_exits": [],
     "skipped": [
-      "XLE",
       "XOM",
-      "1301.TW",
-      "2392.TW",
-      "2481.TW",
-      "2527.TW",
-      "2539.TW",
-      "3532.TW",
-      "4979.TWO",
-      "6196.TW",
-      "6449.TW",
-      "8210.TW"
+      "7801.TWO"
     ],
     "errors": [],
-    "run_at": "2026-12-29 05:38"
+    "run_at": "2026-12-30 05:03"
   }
 }
