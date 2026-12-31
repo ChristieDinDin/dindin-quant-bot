@@ -1960,28 +1960,20 @@
     {
       "date": "2026-12-30",
       "equity": 68555.12961006165
+    },
+    {
+      "date": "2026-12-31",
+      "equity": 68330.10968208313
     }
   ],
   "start_date": "2026-03-12",
-  "last_scan_date": "2026-12-30",
+  "last_scan_date": "2026-12-31",
   "last_scan_summary": {
     "scanned": 1732,
-    "new_entries": [
-      {
-        "symbol": "XLE",
-        "entry_price": 63.11000061035156,
-        "shares": 83,
-        "position_pct": 0.0769,
-        "signal_score": 0.17965341166675616,
-        "reason": "底背離+右側確認 (RSI=29.3, score=0.18, pos=8%)"
-      }
-    ],
+    "new_entries": [],
     "auto_exits": [],
-    "skipped": [
-      "XOM",
-      "7801.TWO"
-    ],
+    "skipped": [],
     "errors": [],
-    "run_at": "2026-12-30 05:03"
+    "run_at": "2026-12-31 05:07"
   }
 }
