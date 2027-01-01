@@ -1964,16 +1964,22 @@
     {
       "date": "2026-12-31",
       "equity": 68330.10968208313
+    },
+    {
+      "date": "2027-01-01",
+      "equity": 68327.72019767761
     }
   ],
   "start_date": "2026-03-12",
-  "last_scan_date": "2026-12-31",
+  "last_scan_date": "2027-01-01",
   "last_scan_summary": {
-    "scanned": 1732,
+    "scanned": 1734,
     "new_entries": [],
     "auto_exits": [],
-    "skipped": [],
+    "skipped": [
+      "5287.TWO"
+    ],
     "errors": [],
-    "run_at": "2026-12-31 05:07"
+    "run_at": "2027-01-01 05:16"
   }
 }
